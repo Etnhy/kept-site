@@ -31,10 +31,30 @@
         categories and tags are created automatically. Importing the same file twice adds the
         entries twice, so import once.</p>
 
+        <h2>Card payments from Apple Pay</h2>
+        <p>Open Shortcuts → Automation → New Automation, choose <em>Wallet</em> (called
+        <em>Transaction</em> before iOS 26), pick your cards and turn on <em>Run Immediately</em>.
+        Add the Kept action <em>Log card payment</em> and set each field — Amount, Merchant,
+        Card — to the matching property of the shortcut input. Payments then appear in Kept
+        as pending entries; confirm them with a tap. More → How to use Kept shows the last
+        calls, so you can see what arrived. Pay with the iPhone itself: payments made with
+        Apple Watch do not trigger the iPhone automation.</p>
+
+        <h2>Apple Watch</h2>
+        <p>Install Kept on the watch from the Watch app on your iPhone. Entries added on the
+        watch go to the pending list on the iPhone. Add the Kept complication to a watch face
+        to see today's spending at a glance.</p>
+
+        <h2>Siri, Shortcuts and Control Center</h2>
+        <p>Say “Add expense in Kept”, or add the Kept actions in Shortcuts. The new entry
+        button can be added to Control Center from its edit mode.</p>
+
         <h2>Backups</h2>
         <p>More → Backup → Create a backup produces a <code>.mbk</code> file with every
-        entry, account, category, tag, budget and rule. Keep it somewhere safe; restoring it
-        replaces the current contents of the app.</p>
+        entry, account, category, tag, budget, rule and receipt. Keep it somewhere safe;
+        restoring it replaces the current contents of the app. You can also open a backup
+        straight from Files, Mail or AirDrop. Before any restore, import or erase, Kept saves
+        an automatic copy — the last 10 are listed under Previous versions.</p>
 
         <h2>iCloud sync</h2>
         <p>More → Sync. It is off by default. Turning it on or off takes effect the next time
